@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+datasets/
+outputs/
+checkpoints/
+*.mp4
+calibration/*.json
+!calibration/.gitkeep

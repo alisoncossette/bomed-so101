@@ -1,0 +1,23 @@
+{
+  "name": "bomed-so101",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SO-101 robotic arm agent for BoMed — takes patient temperature readings and records them via Bolospot relay",
+  "scripts": {
+    "read": "tsx src/temperature-agent.ts",
+    "read:continuous": "tsx src/temperature-agent.ts --continuous",
+    "calibrate": "tsx scripts/calibrate-ocr.ts",
+    "train": "tsx scripts/train-pipeline.ts",
+    "dev": "tsx watch src/temperature-agent.ts --continuous"
+  },
+  "dependencies": {
+    "@bolospot/sdk": "file:../calendar project/packages/bolo-sdk",
+    "sharp": "^0.33.0",
+    "tesseract.js": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4.21.0",
+    "typescript": "^5"
+  }
+}
